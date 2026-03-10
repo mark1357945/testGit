@@ -22,13 +22,13 @@
 
 ## 技術規格
 
-- 模型：Claude Sonnet 4.6 (`claude-sonnet-4-6`)
+- 模型：Claude Sonnet（最新版本）
 - 開發商：Anthropic
 - 知識截止日期：2025 年 8 月
 
 ## 聯絡與回饋
 
-如有問題或想提供回饋，歡迎至 [GitHub Issues](https://github.com/anthropics/claude-code/issues) 回報。
+如有問題或想提供回饋，歡迎至 [Anthropic 官網](https://www.anthropic.com) 聯絡我們。
 
 ---
 
